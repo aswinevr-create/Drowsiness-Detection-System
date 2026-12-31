@@ -32,7 +32,6 @@ EAR drops when the eyes close. If it stays below the threshold (default `0.25`) 
 
 ## Installation
 
-Replace `<your-username>` and `<repo-name>` with your own.
 
 ```powershell
 git https://github.com/aswinevr-create/Drowsiness-Detection-System.git
