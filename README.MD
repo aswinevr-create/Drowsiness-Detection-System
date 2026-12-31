@@ -35,8 +35,8 @@ EAR drops when the eyes close. If it stays below the threshold (default `0.25`) 
 Replace `<your-username>` and `<repo-name>` with your own.
 
 ```powershell
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git https://github.com/aswinevr-create/Drowsiness-Detection-System.git
+cd Drowsiness-Detection-System
 py -3.12 -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .\.venv\Scripts\Activate.ps1
