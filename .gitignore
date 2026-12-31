@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Face model (downloaded automatically on first run)
+face_landmarker.task
+face_landmarker.task.part
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs and local settings
+*.log
+.env
