@@ -37,7 +37,7 @@ Replace `<your-username>` and `<repo-name>` with your own.
 ```powershell
 git https://github.com/aswinevr-create/Drowsiness-Detection-System.git
 cd Drowsiness-Detection-System
-py -3.12 -m venv .venv
+py -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
