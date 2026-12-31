@@ -23,7 +23,8 @@ from mediapipe.tasks.python import BaseOptions, vision
 
 # ---------------- Settings you can tune ----------------
 EAR_THRESHOLD = 0.25   # Below this, the eyes count as closed
-CONSEC_FRAMES = 20     # Closed frames in a row before the alarm
+CONSEC_FRAMES = 20     # Closed frames in a row before the alarm||Change here to change the close time for drowsiness detection
+
 CAMERA_INDEX = 0
 
 MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/face_landmarker/"
