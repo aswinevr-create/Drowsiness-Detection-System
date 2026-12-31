@@ -1,6 +1,6 @@
 # Driver Drowsiness Detection System
 
-A real-time drowsiness detector written in Python. It watches your eyes through a webcam and sounds an alarm if they stay closed for too long.
+A real-time drowsiness detector written in Python. It watches your eyes through a webcam and sounds an alarm if they stay closed for longer than a set time.
 
 > **Note:** This is a learning project, not a certified safety device. Do not rely on it while driving.
 
@@ -11,6 +11,7 @@ A real-time drowsiness detector written in Python. It watches your eyes through 
 - Green eye contours, live EAR value and ALERT / DROWSY status
 - Non-blocking alarm that stops when your eyes open
 - No `dlib` or C++ build tools needed
+- can change the eye close duration using <CONSEC_FRAMES = 20> inside the code  
 
 ## How It Works
 
